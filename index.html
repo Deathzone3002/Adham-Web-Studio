@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -6,127 +7,991 @@
 <meta name="theme-color" content="#0b1020">
 <meta name="description" content="Adham Web Studio creates modern, responsive websites for small businesses and shops in Egypt.">
 <title>Adham Web Studio | Websites that move business forward</title>
-<style>
-:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223b;--text:#f4f7ff;--muted:#a8b4cc;--blue:#5685ff;--cyan:#55e0d0;--line:rgba(255,255,255,.1);--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(57,103,220,.2),transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px}.mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#07101f;font-weight:950}.links{display:flex;gap:25px;color:var(--muted);font-size:14px}.links a:hover{color:var(--white)}.navright{display:flex;gap:10px;align-items:center}.lang,.menu{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 13px;border-radius:12px;cursor:pointer}.menu{display:none}.hero{padding:105px 0 85px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#b9c9ff;background:rgba(86,133,255,.12);border:1px solid rgba(86,133,255,.25);padding:8px 13px;border-radius:99px;font-size:13px;font-weight:700}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}h1{font-size:clamp(44px,6.5vw,76px);line-height:1.04;letter-spacing:-3px;margin:22px 0}h1 span{background:linear-gradient(90deg,#7da0ff,#5ee4d3);background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:610px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;font-weight:800;border:1px solid transparent;transition:.2s}.btn.primary{background:linear-gradient(110deg,var(--blue),#3fc9c1);color:#07101f}.btn.secondary{border-color:var(--line);background:rgba(255,255,255,.035)}.btn:hover{transform:translateY(-2px)}.micro{margin-top:24px;color:var(--muted);font-size:13px}.visual{min-height:360px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,rgba(86,133,255,.25),rgba(85,224,208,.08));filter:blur(3px)}.window{position:relative;width:min(100%,420px);background:#111b31;border:1px solid rgba(255,255,255,.17);border-radius:19px;padding:17px;box-shadow:0 30px 90px rgba(0,0,0,.4);transform:rotate(2deg)}.winbar{display:flex;gap:6px;border-bottom:1px solid var(--line);padding-bottom:13px}.winbar i{width:8px;height:8px;border-radius:50%;background:#ff6c77}.winbar i:nth-child(2){background:#ffcb65}.winbar i:nth-child(3){background:#55dfb2}.mockhero{margin:22px 0 14px;padding:22px;border-radius:13px;background:linear-gradient(130deg,#253f80,#172a4a 65%,#155b68)}.mockhero small{color:#c9d7ff}.mockhero strong{display:block;font-size:26px;line-height:1.15;margin:9px 0}.mockbtn{display:inline-block;background:#fff;color:#14203b;padding:7px 12px;border-radius:7px;font-size:11px;font-weight:900}.mockcards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.mockcards div{height:65px;border-radius:9px;background:linear-gradient(135deg,#25324c,#1a2741);border:1px solid var(--line)}section{padding:80px 0}.sectionhead{max-width:650px;margin-bottom:35px}.kicker{color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.sectionhead h2{font-size:clamp(30px,4vw,45px);line-height:1.15;margin:10px 0}.sectionhead p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:18px;padding:23px}.icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;background:rgba(86,133,255,.15);color:#9db5ff;font-size:21px}.card h3{margin:15px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{overflow:hidden;border:1px solid var(--line);border-radius:19px;background:var(--panel)}.project-art{height:190px;padding:20px;display:flex;align-items:end;background:linear-gradient(135deg,#253c7a,#101b35 70%,#08766f)}.project-art.alt{background:linear-gradient(135deg,#4c347e,#1d244d 60%,#155b68)}.project-art .browser{width:100%;height:125px;border:1px solid rgba(255,255,255,.3);border-radius:12px;background:rgba(7,13,29,.6);padding:12px}.browser b{display:block;font-size:20px;margin-top:18px}.projectbody{padding:21px}.projectbody p{color:var(--muted);font-size:14px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0}.tag{font-size:11px;padding:5px 9px;border-radius:99px;background:rgba(86,133,255,.13);color:#b7caff}.textlink{color:var(--cyan);font-weight:800;font-size:14px}.aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.profilebox{min-height:280px;border-radius:22px;background:linear-gradient(145deg,#243e7c,#12243d 60%,#12645e);display:grid;place-items:center;border:1px solid var(--line)}.avatar{width:130px;height:130px;border-radius:40px;background:linear-gradient(135deg,#75a0ff,#54ddcf);display:grid;place-items:center;color:#0b1630;font-size:54px;font-weight:950;box-shadow:0 20px 55px rgba(0,0,0,.3)}.aboutcopy p{color:var(--muted)}.skills{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.skill{padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:#d8e1f6;font-size:13px}.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.price.featured{border-color:rgba(86,133,255,.7);box-shadow:0 0 35px rgba(86,133,255,.12)}.price h3{margin:0}.amount{font-size:29px;font-weight:900;margin:12px 0}.amount small{font-size:12px;color:var(--muted);font-weight:500}.price p,.price li{color:var(--muted);font-size:14px}.price ul{padding-inline-start:20px;min-height:110px}.contactbox{border:1px solid rgba(86,133,255,.3);border-radius:24px;padding:38px;background:radial-gradient(circle at 90% 0%,rgba(86,133,255,.22),transparent 45%),var(--panel)}.contactbox h2{font-size:clamp(30px,4vw,44px);margin:8px 0}.contactbox p{color:var(--muted);max-width:620px}.contactactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}.footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.wa{position:fixed;bottom:22px;right:22px;z-index:9;width:55px;height:55px;border-radius:50%;background:#20c879;color:#062317;display:grid;place-items:center;font-size:24px;box-shadow:0 10px 30px rgba(0,0,0,.3)}html[dir=rtl] body{font-family:Tahoma,Arial,sans-serif}html[dir=rtl] .links{direction:rtl}html[dir=rtl] .projectbody,html[dir=rtl] .card,html[dir=rtl] .price{text-align:right}
 
-/* Motion system: smooth entrance, staggered cards and gentle floating details */
-@keyframes riseIn{from{opacity:0;transform:translate3d(0,34px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@keyframes slideFromLeft{from{opacity:0;transform:translate3d(-48px,0,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@keyframes slideFromRight{from{opacity:0;transform:translate3d(48px,0,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@keyframes softGlow{0%,100%{box-shadow:0 0 25px rgba(86,133,255,.12)}50%{box-shadow:0 0 55px rgba(85,224,208,.22)}}
-@keyframes floatWindow{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-13px) rotate(1deg)}}
-@keyframes floatOrb{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.09);opacity:1}}
-@keyframes shimmer{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+<style>
+:root{
+--bg:#0b1020;
+--panel:#121a2e;
+--panel2:#17223b;
+--text:#f4f7ff;
+--muted:#a8b4cc;
+--blue:#5685ff;
+--cyan:#55e0d0;
+--line:rgba(255,255,255,.1);
+--white:#fff
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:radial-gradient(ellipse at 80% 0%,rgba(57,103,220,.2),transparent 38%),var(--bg);
+color:var(--text);
+font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+line-height:1.6
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+
+.nav{
+position:sticky;
+top:0;
+z-index:10;
+background:rgba(11,16,32,.82);
+backdrop-filter:blur(16px);
+border-bottom:1px solid var(--line)
+}
+.navin{
+height:76px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px
+}
+.brand{
+display:flex;
+align-items:center;
+gap:11px;
+font-weight:850;
+letter-spacing:.2px
+}
+.mark{
+width:39px;
+height:39px;
+border-radius:13px;
+background:linear-gradient(135deg,var(--blue),var(--cyan));
+display:grid;
+place-items:center;
+color:#07101f;
+font-weight:950
+}
+.links{
+display:flex;
+gap:25px;
+color:var(--muted);
+font-size:14px
+}
+.links a:hover{color:var(--white)}
+.navright{display:flex;gap:10px;align-items:center}
+.lang,.menu{
+border:1px solid var(--line);
+background:var(--panel);
+color:var(--text);
+padding:9px 13px;
+border-radius:12px;
+cursor:pointer
+}
+.menu{display:none}
+
+.hero{padding:105px 0 85px;overflow:hidden}
+.hero-grid{
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:50px;
+align-items:center
+}
+.eyebrow{
+display:inline-flex;
+align-items:center;
+gap:9px;
+color:#b9c9ff;
+background:rgba(86,133,255,.12);
+border:1px solid rgba(86,133,255,.25);
+padding:8px 13px;
+border-radius:99px;
+font-size:13px;
+font-weight:700
+}
+.dot{
+width:8px;
+height:8px;
+border-radius:50%;
+background:var(--cyan);
+box-shadow:0 0 15px var(--cyan)
+}
+h1{
+font-size:clamp(44px,6.5vw,76px);
+line-height:1.04;
+letter-spacing:-3px;
+margin:22px 0
+}
+h1 span{
+background:linear-gradient(90deg,#7da0ff,#5ee4d3);
+background-clip:text;
+color:transparent
+}
+.lead{
+font-size:18px;
+color:var(--muted);
+max-width:610px
+}
+.actions{
+display:flex;
+gap:13px;
+flex-wrap:wrap;
+margin-top:30px
+}
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+padding:13px 19px;
+border-radius:13px;
+font-weight:800;
+border:1px solid transparent;
+transition:.2s
+}
+.btn.primary{
+background:linear-gradient(110deg,var(--blue),#3fc9c1);
+color:#07101f
+}
+.btn.secondary{
+border-color:var(--line);
+background:rgba(255,255,255,.035)
+}
+.btn:hover{transform:translateY(-2px)}
+.micro{margin-top:24px;color:var(--muted);font-size:13px}
+
+.visual{
+min-height:360px;
+position:relative;
+display:grid;
+place-items:center
+}
+.orb{
+position:absolute;
+width:300px;
+height:300px;
+border-radius:50%;
+background:linear-gradient(135deg,rgba(86,133,255,.25),rgba(85,224,208,.08));
+filter:blur(3px)
+}
+.window{
+position:relative;
+width:min(100%,420px);
+background:#111b31;
+border:1px solid rgba(255,255,255,.17);
+border-radius:19px;
+padding:17px;
+box-shadow:0 30px 90px rgba(0,0,0,.4);
+transform:rotate(2deg)
+}
+.winbar{
+display:flex;
+gap:6px;
+border-bottom:1px solid var(--line);
+padding-bottom:13px
+}
+.winbar i{
+width:8px;
+height:8px;
+border-radius:50%;
+background:#ff6c77
+}
+.winbar i:nth-child(2){background:#ffcb65}
+.winbar i:nth-child(3){background:#55dfb2}
+.mockhero{
+margin:22px 0 14px;
+padding:22px;
+border-radius:13px;
+background:linear-gradient(130deg,#253f80,#172a4a 65%,#155b68)
+}
+.mockhero small{color:#c9d7ff}
+.mockhero strong{
+display:block;
+font-size:26px;
+line-height:1.15;
+margin:9px 0
+}
+.mockbtn{
+display:inline-block;
+background:#fff;
+color:#14203b;
+padding:7px 12px;
+border-radius:7px;
+font-size:11px;
+font-weight:900
+}
+.mockcards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:9px
+}
+.mockcards div{
+height:65px;
+border-radius:9px;
+background:linear-gradient(135deg,#25324c,#1a2741);
+border:1px solid var(--line)
+}
+
+section{padding:80px 0}
+.sectionhead{max-width:650px;margin-bottom:35px}
+.kicker{
+color:var(--cyan);
+font-size:12px;
+font-weight:900;
+letter-spacing:2px;
+text-transform:uppercase
+}
+.sectionhead h2{
+font-size:clamp(30px,4vw,45px);
+line-height:1.15;
+margin:10px 0
+}
+.sectionhead p{color:var(--muted);margin:0}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px
+}
+.card{
+background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+border:1px solid var(--line);
+border-radius:18px;
+padding:23px
+}
+.icon{
+width:45px;
+height:45px;
+border-radius:14px;
+display:grid;
+place-items:center;
+background:rgba(86,133,255,.15);
+color:#9db5ff;
+font-size:21px
+}
+.card h3{margin:15px 0 7px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px
+}
+.project{
+overflow:hidden;
+border:1px solid var(--line);
+border-radius:19px;
+background:var(--panel)
+}
+.project-art{
+height:190px;
+padding:20px;
+display:flex;
+align-items:end;
+background:linear-gradient(135deg,#253c7a,#101b35 70%,#08766f)
+}
+.project-art.alt{
+background:linear-gradient(135deg,#4c347e,#1d244d 60%,#155b68)
+}
+.project-art .browser{
+width:100%;
+height:125px;
+border:1px solid rgba(255,255,255,.3);
+border-radius:12px;
+background:rgba(7,13,29,.6);
+padding:12px
+}
+.browser b{display:block;font-size:20px;margin-top:18px}
+.projectbody{padding:21px}
+.projectbody p{color:var(--muted);font-size:14px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0}
+.tag{
+font-size:11px;
+padding:5px 9px;
+border-radius:99px;
+background:rgba(86,133,255,.13);
+color:#b7caff
+}
+.textlink{color:var(--cyan);font-weight:800;font-size:14px}
+
+.aboutgrid{
+display:grid;
+grid-template-columns:.8fr 1.2fr;
+gap:35px;
+align-items:center
+}
+.profilebox{
+min-height:280px;
+border-radius:22px;
+background:linear-gradient(145deg,#243e7c,#12243d 60%,#12645e);
+display:grid;
+place-items:center;
+border:1px solid var(--line)
+}
+.avatar{
+width:130px;
+height:130px;
+border-radius:40px;
+background:linear-gradient(135deg,#75a0ff,#54ddcf);
+display:grid;
+place-items:center;
+color:#0b1630;
+font-size:54px;
+font-weight:950;
+box-shadow:0 20px 55px rgba(0,0,0,.3)
+}
+.aboutcopy p{color:var(--muted)}
+.skills{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+.skill{
+padding:8px 12px;
+border:1px solid var(--line);
+border-radius:10px;
+color:#d8e1f6;
+font-size:13px
+}
+
+/* FOUR PRICING PACKAGES */
+.pricing{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:16px
+}
+.price{
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:18px;
+padding:24px;
+min-width:0
+}
+.price.featured{
+border-color:rgba(86,133,255,.7);
+box-shadow:0 0 35px rgba(86,133,255,.12)
+}
+.price h3{margin:0}
+.amount{
+font-size:29px;
+font-weight:900;
+margin:12px 0;
+white-space:nowrap
+}
+.amount small{
+font-size:12px;
+color:var(--muted);
+font-weight:500
+}
+.price p,.price li{
+color:var(--muted);
+font-size:14px
+}
+.price ul{
+padding-inline-start:20px;
+min-height:110px
+}
+.price .textlink{
+display:inline-block;
+margin-top:8px
+}
+
+.contactbox{
+border:1px solid rgba(86,133,255,.3);
+border-radius:24px;
+padding:38px;
+background:radial-gradient(circle at 90% 0%,rgba(86,133,255,.22),transparent 45%),var(--panel)
+}
+.contactbox h2{
+font-size:clamp(30px,4vw,44px);
+margin:8px 0
+}
+.contactbox p{color:var(--muted);max-width:620px}
+.contactactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}
+
+.footer{
+border-top:1px solid var(--line);
+padding:27px 0;
+color:var(--muted);
+font-size:13px
+}
+.footerin{
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap
+}
+.wa{
+position:fixed;
+bottom:22px;
+right:22px;
+z-index:9;
+width:55px;
+height:55px;
+border-radius:50%;
+background:#20c879;
+color:#062317;
+display:grid;
+place-items:center;
+font-size:24px;
+box-shadow:0 10px 30px rgba(0,0,0,.3)
+}
+
+html[dir=rtl] body{font-family:Tahoma,Arial,sans-serif}
+html[dir=rtl] .links{direction:rtl}
+html[dir=rtl] .projectbody,
+html[dir=rtl] .card,
+html[dir=rtl] .price{text-align:right}
+
+/* ANIMATIONS */
+@keyframes riseIn{
+from{opacity:0;transform:translate3d(0,34px,0)}
+to{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes slideFromLeft{
+from{opacity:0;transform:translate3d(-48px,0,0)}
+to{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes slideFromRight{
+from{opacity:0;transform:translate3d(48px,0,0)}
+to{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes softGlow{
+0%,100%{box-shadow:0 0 25px rgba(86,133,255,.12)}
+50%{box-shadow:0 0 55px rgba(85,224,208,.22)}
+}
+@keyframes floatWindow{
+0%,100%{transform:translateY(0) rotate(2deg)}
+50%{transform:translateY(-13px) rotate(1deg)}
+}
+@keyframes floatOrb{
+0%,100%{transform:scale(1);opacity:.8}
+50%{transform:scale(1.09);opacity:1}
+}
+@keyframes shimmer{
+0%{background-position:0% 50%}
+100%{background-position:200% 50%}
+}
+
 .hero .eyebrow{animation:riseIn .7s both}
 .hero h1{animation:slideFromLeft .85s .08s both}
 .hero .lead{animation:riseIn .85s .18s both}
 .hero .actions{animation:riseIn .85s .28s both}
 .hero .micro{animation:riseIn .85s .38s both}
-.window{animation:floatWindow 6s ease-in-out infinite,softGlow 5s ease-in-out infinite}
+.window{
+animation:floatWindow 6s ease-in-out infinite,softGlow 5s ease-in-out infinite
+}
 .orb{animation:floatOrb 7s ease-in-out infinite}
-.mark{background-size:200% 200%;animation:shimmer 5s ease-in-out infinite}
-.btn{transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,background .28s}
-.btn:hover{transform:translateY(-4px) scale(1.025);box-shadow:0 13px 28px rgba(65,115,230,.22)}
+.mark{
+background-size:200% 200%;
+animation:shimmer 5s ease-in-out infinite
+}
+.btn{
+transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,background .28s
+}
+.btn:hover{
+transform:translateY(-4px) scale(1.025);
+box-shadow:0 13px 28px rgba(65,115,230,.22)
+}
 .btn:active{transform:translateY(-1px) scale(.99)}
-.card,.project,.price,.profilebox{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
-.card:hover,.project:hover,.price:hover{transform:translateY(-8px);border-color:rgba(85,224,208,.42);box-shadow:0 20px 45px rgba(0,0,0,.2)}
+
+.card,.project,.price,.profilebox{
+transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s
+}
+.card:hover,.project:hover,.price:hover{
+transform:translateY(-8px);
+border-color:rgba(85,224,208,.42);
+box-shadow:0 20px 45px rgba(0,0,0,.2)
+}
 .project-art{transition:background-size .5s,filter .5s}
 .project:hover .project-art{filter:saturate(1.22)}
 .icon{transition:transform .35s,background .35s}
-.card:hover .icon{transform:rotate(-8deg) scale(1.1);background:rgba(85,224,208,.17)}
+.card:hover .icon{
+transform:rotate(-8deg) scale(1.1);
+background:rgba(85,224,208,.17)
+}
 .nav{transition:background .3s,box-shadow .3s}
-.nav:has(+ main section:not(:first-child)){box-shadow:0 8px 25px rgba(0,0,0,.12)}
+.nav:has(+ main section:not(:first-child)){
+box-shadow:0 8px 25px rgba(0,0,0,.12)
+}
 .wa{transition:transform .25s,box-shadow .25s}
-.wa:hover{transform:translateY(-5px) scale(1.07);box-shadow:0 14px 34px rgba(32,200,121,.28)}
-/* Elements reveal in gentle horizontal/vertical slides as they enter view */
-.js-motion .reveal{opacity:0;transform:translate3d(0,34px,0);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.25,1)}
+.wa:hover{
+transform:translateY(-5px) scale(1.07);
+box-shadow:0 14px 34px rgba(32,200,121,.28)
+}
+
+/* SCROLL REVEALS */
+.js-motion .reveal{
+opacity:0;
+transform:translate3d(0,34px,0);
+transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.25,1)
+}
 .js-motion .reveal.from-left{transform:translate3d(-48px,0,0)}
 .js-motion .reveal.from-right{transform:translate3d(48px,0,0)}
-.js-motion .reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.js-motion .reveal.is-visible{
+opacity:1;
+transform:translate3d(0,0,0)
+}
 .js-motion .reveal[data-delay="1"]{transition-delay:.10s}
 .js-motion .reveal[data-delay="2"]{transition-delay:.20s}
 .js-motion .reveal[data-delay="3"]{transition-delay:.30s}
 .js-motion .reveal[data-delay="4"]{transition-delay:.40s}
+
 @media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
- .js-motion .reveal{opacity:1;transform:none}
+*,*::before,*::after{
+scroll-behavior:auto!important;
+animation-duration:.01ms!important;
+animation-iteration-count:1!important;
+transition-duration:.01ms!important
+}
+.js-motion .reveal{opacity:1;transform:none}
 }
 
-@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:#10182b;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{padding:70px 0 55px}.hero-grid,.aboutgrid{grid-template-columns:1fr}.visual{min-height:300px}.cards,.pricing{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}.sectionhead{margin-bottom:25px}}
-@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.cards,.pricing{grid-template-columns:1fr}.navin{height:68px}.hero{padding-top:55px}h1{letter-spacing:-2px}.lead{font-size:16px}.visual{min-height:270px}.orb{width:230px;height:230px}.window{padding:12px}.mockhero{padding:16px}.mockhero strong{font-size:21px}section{padding:60px 0}.contactbox{padding:25px 20px}.wa{right:14px;bottom:14px}}
+/* TABLET */
+@media(max-width:800px){
+.links{
+display:none;
+position:absolute;
+top:76px;
+left:0;
+right:0;
+padding:20px;
+background:#10182b;
+flex-direction:column;
+gap:15px;
+border-bottom:1px solid var(--line)
+}
+.links.open{display:flex}
+.menu{display:block}
+.hero{padding:70px 0 55px}
+.hero-grid,.aboutgrid{grid-template-columns:1fr}
+.visual{min-height:300px}
+.cards,.pricing{grid-template-columns:repeat(2,minmax(0,1fr))}
+.projects{grid-template-columns:1fr}
+.sectionhead{margin-bottom:25px}
+}
+
+/* MOBILE */
+@media(max-width:540px){
+.wrap{width:min(100% - 28px,1120px)}
+.cards,.pricing{grid-template-columns:1fr}
+.navin{height:68px}
+.hero{padding-top:55px}
+h1{letter-spacing:-2px}
+.lead{font-size:16px}
+.visual{min-height:270px}
+.orb{width:230px;height:230px}
+.window{padding:12px}
+.mockhero{padding:16px}
+.mockhero strong{font-size:21px}
+section{padding:60px 0}
+.contactbox{padding:25px 20px}
+.wa{right:14px;bottom:14px}
+}
 </style>
 </head>
-<body>
-<header class="nav"><div class="wrap navin">
-<a class="brand" href="#home"><span class="mark">A.</span><span>ADHAM <span style="color:#7fa1ff">WEB STUDIO</span></span></a>
-<nav class="links" id="navlinks"><a href="#services" data-en="Services" data-ar="الخدمات">Services</a><a href="#work" data-en="My work" data-ar="أعمالي">My work</a><a href="#about" data-en="About" data-ar="من أنا">About</a><a href="#pricing" data-en="Packages" data-ar="الباقات">Packages</a><a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a></nav>
-<div class="navright"><button class="lang" id="langBtn" type="button">العربية</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="eyebrow"><span class="dot"></span><span data-en="FREELANCE WEB DEVELOPER · EGYPT" data-ar="مطور ويب مستقل · مصر">FREELANCE WEB DEVELOPER · EGYPT</span></div>
-<h1 data-en-html="I build websites that make your business <span>stand out.</span>" data-ar-html="أصمم مواقع تجعل مشروعك <span>مميزًا.</span>">I build websites that make your business <span>stand out.</span></h1>
-<p class="lead" data-en="I'm Adham, a freelance web developer creating modern, responsive websites for small businesses, shops and growing brands in Egypt." data-ar="أنا أدهم، مطور ويب مستقل أصمم مواقع عصرية ومتجاوبة للشركات الصغيرة والمتاجر والعلامات التجارية في مصر.">I'm Adham, a freelance web developer creating modern, responsive websites for small businesses, shops and growing brands in Egypt.</p>
-<div class="actions"><a class="btn primary" href="#work" data-en="Explore my work ↗" data-ar="شاهد أعمالي ↗">Explore my work ↗</a><a class="btn secondary" href="#contact" data-en="Let's talk" data-ar="لنتحدث">Let's talk</a></div>
-<div class="micro" data-en="Creative design · Responsive development · Clear communication" data-ar="تصميم إبداعي · تطوير متجاوب · تواصل واضح">Creative design · Responsive development · Clear communication</div></div>
-<div class="visual"><div class="orb"></div><div class="window"><div class="winbar"><i></i><i></i><i></i></div><div class="mockhero"><small>YOUR BRAND · YOUR WEBSITE</small><strong>Make a great first impression.</strong><span class="mockbtn">Explore more</span></div><div class="mockcards"><div></div><div></div><div></div></div></div></div>
-</div></section>
-<section id="services"><div class="wrap"><div class="sectionhead"><div class="kicker" data-en="WHAT I DO" data-ar="ماذا أقدم">WHAT I DO</div><h2 data-en="Websites built around your business." data-ar="مواقع مصممة لتناسب مشروعك.">Websites built around your business.</h2><p data-en="From a simple online presence to a product catalog, I focus on making your business look professional and easy to reach." data-ar="من موقع تعريفي بسيط إلى كتالوج منتجات، أركز على إبراز مشروعك بشكل احترافي وتسهيل وصول العملاء إليك.">From a simple online presence to a product catalog, I focus on making your business look professional and easy to reach.</p></div>
-<div class="cards">
-<article class="card"><div class="icon">✦</div><h3 data-en="Business websites" data-ar="مواقع الشركات">Business websites</h3><p data-en="A professional home for your business, with clear information about your services, location and contact details." data-ar="واجهة احترافية لمشروعك تعرض خدماتك وموقعك وطرق التواصل بوضوح.">A professional home for your business, with clear information about your services, location and contact details.</p></article>
-<article class="card"><div class="icon">▦</div><h3 data-en="Product catalogs" data-ar="كتالوج المنتجات">Product catalogs</h3><p data-en="Showcase products, photos and prices, with convenient WhatsApp ordering." data-ar="اعرض المنتجات والصور والأسعار مع إمكانية الطلب بسهولة عبر واتساب.">Showcase products, photos and prices, with convenient WhatsApp ordering.</p></article>
-<article class="card"><div class="icon">↗</div><h3 data-en="Landing pages" data-ar="صفحات تسويقية">Landing pages</h3><p data-en="Focused pages for a product, promotion, service or advertising campaign." data-ar="صفحات مركزة لمنتج أو عرض أو خدمة أو حملة إعلانية.">Focused pages for a product, promotion, service or advertising campaign.</p></article>
-</div></div></section>
-<section id="work"><div class="wrap"><div class="sectionhead"><div class="kicker" data-en="SELECTED WORK" data-ar="نماذج من أعمالي">SELECTED WORK</div><h2 data-en="A few things I've been building." data-ar="بعض المشاريع التي أعمل عليها.">A few things I've been building.</h2><p data-en="A selection of personal and development projects. More work can be added as the portfolio grows." data-ar="مجموعة من المشاريع الشخصية والتطويرية، ويمكن إضافة المزيد مع نمو معرض الأعمال.">A selection of personal and development projects. More work can be added as the portfolio grows.</p></div>
-<div class="projects">
-<article class="project"><div class="project-art"><div class="browser"><span style="color:#9bb4ff;font-size:10px">RAMOAS STORE</span><b>Find what you need.</b><span style="color:#c6d5f4;font-size:11px">Product catalog · Shopping experience</span></div></div><div class="projectbody"><h3>RAMOAS STORE</h3><p data-en="A product catalog and store experience, designed to present products clearly and help visitors find where to buy." data-ar="كتالوج ومتجر لعرض المنتجات بوضوح ومساعدة الزوار في معرفة أماكن الشراء.">A product catalog and store experience, designed to present products clearly and help visitors find where to buy.</p><div class="tags"><span class="tag">Web development</span><span class="tag">Product catalog</span><span class="tag">Bilingual UI</span></div><a class="textlink" href="https://deathzone3002.github.io/RAMOAS-STORE/" target="_blank" rel="noopener">Visit live project ↗</a></div></article>
-<article class="project"><div class="project-art alt"><div class="browser"><span style="color:#c5aaff;font-size:10px">MICROPAL</span><b>A tiny companion.</b><span style="color:#c6d5f4;font-size:11px">ESP8266 · OLED · Embedded UI</span></div></div><div class="projectbody"><h3>MicroPal</h3><p data-en="A handheld virtual-pet project combining embedded programming, interface design and hardware prototyping." data-ar="مشروع حيوان أليف افتراضي محمول يجمع بين برمجة الأنظمة المدمجة وتصميم الواجهات والنماذج الإلكترونية.">A handheld virtual-pet project combining embedded programming, interface design and hardware prototyping.</p><div class="tags"><span class="tag">ESP8266</span><span class="tag">Arduino</span><span class="tag">UI design</span></div><span class="textlink" data-en="Personal project · In development" data-ar="مشروع شخصي · قيد التطوير">Personal project · In development</span></div></article>
-</div></div></section>
-<section id="about"><div class="wrap aboutgrid"><div class="profilebox"><div class="avatar">A.</div></div><div class="aboutcopy"><div class="kicker" data-en="A LITTLE ABOUT ME" data-ar="نبذة عني">A LITTLE ABOUT ME</div><h2 data-en="Hey, I'm Adham." data-ar="مرحبًا، أنا أدهم.">Hey, I'm Adham.</h2><p data-en="I'm a freelance web developer based in Egypt. I enjoy turning ideas into useful, attractive websites. I work on the design and development, and I care about the details that make a site easy to use on phones and computers." data-ar="أنا مطور ويب مستقل من مصر. أحب تحويل الأفكار إلى مواقع جذابة وعملية. أهتم بالتصميم والتطوير وبالتفاصيل التي تجعل الموقع سهل الاستخدام على الهاتف والكمبيوتر.">I'm a freelance web developer based in Egypt. I enjoy turning ideas into useful, attractive websites. I work on the design and development, and I care about the details that make a site easy to use on phones and computers.</p><p data-en="My goal is simple: help small businesses build a stronger online presence with a website that fits their needs." data-ar="هدفي بسيط: مساعدة المشروعات الصغيرة على بناء حضور أقوى على الإنترنت من خلال موقع يناسب احتياجاتها.">My goal is simple: help small businesses build a stronger online presence with a website that fits their needs.</p><div class="skills"><span class="skill">HTML & CSS</span><span class="skill">JavaScript</span><span class="skill">Responsive design</span><span class="skill">GitHub Pages</span><span class="skill">UI development</span></div></div></div></section>
-<section id="pricing"><div class="wrap"><div class="sectionhead"><div class="kicker" data-en="STARTING PACKAGES" data-ar="باقات مبدئية">STARTING PACKAGES</div><h2 data-en="Clear starting points." data-ar="باقات واضحة للبدء.">Clear starting points.</h2><p data-en="Indicative starting prices in EGP. Final quotes depend on pages, content and features." data-ar="أسعار استرشادية مبدئية بالجنيه المصري. يتحدد السعر النهائي حسب الصفحات والمحتوى والخصائص المطلوبة.">Indicative starting prices in EGP. Final quotes depend on pages, content and features.</p></div>
-<div class="pricing">
-<article class="price"><h3 data-en="Landing page" data-ar="صفحة تسويقية">Landing page</h3><div class="amount">EGP 300+ <small data-en="starting from" data-ar="يبدأ من">starting from</small></div><p data-en="A focused page for one offer, service or campaign." data-ar="صفحة مركزة لعرض أو خدمة أو حملة واحدة.">A focused page for one offer, service or campaign.</p><ul><li data-en="Single-page design" data-ar="تصميم صفحة واحدة">Single-page design</li><li data-en="Mobile responsive" data-ar="متوافقة مع الهاتف">Mobile responsive</li><li data-en="Contact / WhatsApp link" data-ar="رابط تواصل أو واتساب">Contact / WhatsApp link</li></ul><a class="textlink" href="#contact" data-en="Ask about this ↗" data-ar="استفسر عن الباقة ↗">Ask about this ↗</a></article>
-<article class="price featured"><h3 data-en="Business website" data-ar="موقع شركة أو مشروع">Business website</h3><div class="amount">EGP 500+ <small data-en="starting from" data-ar="يبدأ من">starting from</small></div><p data-en="A polished website for a shop or small business." data-ar="موقع احترافي لمتجر أو مشروع صغير.">A polished website for a shop or small business.</p><ul><li data-en="Up to 5 pages" data-ar="حتى 5 صفحات">Up to 5 pages</li><li data-en="Responsive layout" data-ar="تصميم متجاوب">Responsive layout</li><li data-en="Basic SEO setup" data-ar="إعداد أساسي لمحركات البحث">Basic SEO setup</li></ul><a class="textlink" href="#contact" data-en="Ask about this ↗" data-ar="استفسر عن الباقة ↗">Ask about this ↗</a></article>
-<article class="price"><h3 data-en="Product catalog" data-ar="كتالوج منتجات">Product catalog</h3><div class="amount">EGP 1000+ <small data-en="starting from" data-ar="يبدأ من">starting from</small></div><p data-en="A simple way to display products and receive inquiries." data-ar="طريقة سهلة لعرض المنتجات واستقبال استفسارات العملاء.">A simple way to display products and receive inquiries.</p><ul><li data-en="Product listings" data-ar="قوائم المنتجات">Product listings</li><li data-en="Photos and prices" data-ar="الصور والأسعار">Photos and prices</li><li data-en="WhatsApp order links" data-ar="روابط طلب عبر واتساب">WhatsApp order links</li></ul><a class="textlink" href="#contact" data-en="Ask about this ↗" data-ar="استفسر عن الباقة ↗">Ask about this ↗</a></article>
-</div><p style="color:var(--muted);font-size:12px;margin-top:18px" data-en="Online card-payment integration is not currently included. Domain, hosting, paid services and extra features are quoted separately." data-ar="الدفع الإلكتروني بالبطاقات غير متاح حاليًا. يتم تسعير النطاق والاستضافة والخدمات المدفوعة والخصائص الإضافية بشكل منفصل.">Online card-payment integration is not currently included. Domain, hosting, paid services and extra features are quoted separately.</p></div></section>
-<section id="contact"><div class="wrap"><div class="contactbox"><div class="kicker" data-en="HAVE A PROJECT IN MIND?" data-ar="هل لديك مشروع؟">HAVE A PROJECT IN MIND?</div><h2 data-en="Let's build something great." data-ar="لنبنِ شيئًا رائعًا معًا.">Let's build something great.</h2><p data-en="Tell me a little about your business and what kind of website you need. I'll get back to you to discuss the next steps." data-ar="أخبرني قليلًا عن مشروعك ونوع الموقع الذي تحتاجه، وسأتواصل معك لمناقشة الخطوات التالية.">Tell me a little about your business and what kind of website you need. I'll get back to you to discuss the next steps.</p><div class="contactactions"><a class="btn primary" href="https://wa.me/201000006619" target="_blank" rel="noopener" data-en="Message me on WhatsApp ↗" data-ar="راسلني على واتساب ↗">Message me on WhatsApp ↗</a></div><p style="font-size:12px;margin-top:17px" data-en="For project inquiries, please include your business type, goals and preferred deadline." data-ar="لطلب عرض سعر، يُرجى توضيح نوع النشاط والأهداف والموعد المطلوب.">For project inquiries, please include your business type, goals and preferred deadline.</p></div></div></section>
-</main>
-<footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> Adham Web Studio. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></span><span data-en="Designed & developed by Adham · Egypt" data-ar="تصميم وتطوير أدهم · مصر">Designed & developed by Adham · Egypt</span></div></footer>
-<a class="wa" href="https://wa.me/201000006619" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
-<script>
-const langBtn=document.getElementById('langBtn'), menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
-let lang=localStorage.getItem('adham-site-language')||'en';
-function setLang(next){lang=next;localStorage.setItem('adham-site-language',lang);document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.querySelectorAll('[data-en-html]').forEach(el=>el.innerHTML=el.dataset[lang+'Html']);langBtn.textContent=lang==='en'?'العربية':'English';}
-langBtn.addEventListener('click',()=>setLang(lang==='en'?'ar':'en'));
-menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.getElementById('year').textContent=new Date().getFullYear();setLang(lang);
 
-// Scroll-triggered slide reveals with a graceful fallback for older browsers.
-document.documentElement.classList.add('js-motion');
-const revealTargets = document.querySelectorAll(
-  'section .sectionhead, section .card, section .project, section .aboutgrid > *, section .price, section .contactbox'
-);
-revealTargets.forEach((el, index) => {
-  el.classList.add('reveal');
-  if (el.matches('.aboutgrid > :first-child, .sectionhead')) el.classList.add('from-left');
-  if (el.matches('.aboutgrid > :last-child')) el.classList.add('from-right');
-  if (el.matches('.card, .project, .price')) el.dataset.delay = String((index % 4) + 1);
+<body>
+
+<header class="nav">
+<div class="wrap navin">
+<a class="brand" href="#home">
+<span class="mark">A.</span>
+<span>ADHAM <span style="color:#7fa1ff">WEB STUDIO</span></span>
+</a>
+
+<nav class="links" id="navlinks">
+<a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+<a href="#work" data-en="My work" data-ar="أعمالي">My work</a>
+<a href="#about" data-en="About" data-ar="من أنا">About</a>
+<a href="#pricing" data-en="Packages" data-ar="الباقات">Packages</a>
+<a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+</nav>
+
+<div class="navright">
+<button class="lang" id="langBtn" type="button">العربية</button>
+<button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+</div>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+
+<div>
+<div class="eyebrow">
+<span class="dot"></span>
+<span data-en="FREELANCE WEB DEVELOPER · EGYPT" data-ar="مطور ويب مستقل · مصر">FREELANCE WEB DEVELOPER · EGYPT</span>
+</div>
+
+<h1 data-en-html="I build websites that make your business <span>stand out.</span>" data-ar-html="أصمم مواقع تجعل مشروعك <span>مميزًا.</span>">
+I build websites that make your business <span>stand out.</span>
+</h1>
+
+<p class="lead" data-en="I'm Adham, a freelance web developer creating modern, responsive websites for small businesses, shops and growing brands in Egypt." data-ar="أنا أدهم، مطور ويب مستقل أصمم مواقع عصرية ومتجاوبة للشركات الصغيرة والمتاجر والعلامات التجارية في مصر.">
+I'm Adham, a freelance web developer creating modern, responsive websites for small businesses, shops and growing brands in Egypt.
+</p>
+
+<div class="actions">
+<a class="btn primary" href="#work" data-en="Explore my work ↗" data-ar="شاهد أعمالي ↗">Explore my work ↗</a>
+<a class="btn secondary" href="#contact" data-en="Let's talk" data-ar="لنتحدث">Let's talk</a>
+</div>
+
+<div class="micro" data-en="Creative design · Responsive development · Clear communication" data-ar="تصميم إبداعي · تطوير متجاوب · تواصل واضح">
+Creative design · Responsive development · Clear communication
+</div>
+</div>
+
+<div class="visual">
+<div class="orb"></div>
+<div class="window">
+<div class="winbar"><i></i><i></i><i></i></div>
+<div class="mockhero">
+<small>YOUR BRAND · YOUR WEBSITE</small>
+<strong>Make a great first impression.</strong>
+<span class="mockbtn">Explore more</span>
+</div>
+<div class="mockcards"><div></div><div></div><div></div></div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="wrap">
+<div class="sectionhead">
+<div class="kicker" data-en="WHAT I DO" data-ar="ماذا أقدم">WHAT I DO</div>
+<h2 data-en="Websites built around your business." data-ar="مواقع مصممة لتناسب مشروعك.">Websites built around your business.</h2>
+<p data-en="From a simple online presence to a product catalog, I focus on making your business look professional and easy to reach." data-ar="من موقع تعريفي بسيط إلى كتالوج منتجات، أركز على إبراز مشروعك بشكل احترافي وتسهيل وصول العملاء إليك.">
+From a simple online presence to a product catalog, I focus on making your business look professional and easy to reach.
+</p>
+</div>
+
+<div class="cards">
+<article class="card">
+<div class="icon">✦</div>
+<h3 data-en="Business websites" data-ar="مواقع الشركات">Business websites</h3>
+<p data-en="A professional home for your business, with clear information about your services, location and contact details." data-ar="واجهة احترافية لمشروعك تعرض خدماتك وموقعك وطرق التواصل بوضوح.">
+A professional home for your business, with clear information about your services, location and contact details.
+</p>
+</article>
+
+<article class="card">
+<div class="icon">▦</div>
+<h3 data-en="Product catalogs" data-ar="كتالوج المنتجات">Product catalogs</h3>
+<p data-en="Showcase products, photos and prices, with convenient WhatsApp ordering." data-ar="اعرض المنتجات والصور والأسعار مع إمكانية الطلب بسهولة عبر واتساب.">
+Showcase products, photos and prices, with convenient WhatsApp ordering.
+</p>
+</article>
+
+<article class="card">
+<div class="icon">↗</div>
+<h3 data-en="Landing pages" data-ar="صفحات تسويقية">Landing pages</h3>
+<p data-en="Focused pages for a product, promotion, service or advertising campaign." data-ar="صفحات مركزة لمنتج أو عرض أو خدمة أو حملة إعلانية.">
+Focused pages for a product, promotion, service or advertising campaign.
+</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+<div class="wrap">
+
+<div class="sectionhead">
+<div class="kicker" data-en="SELECTED WORK" data-ar="نماذج من أعمالي">SELECTED WORK</div>
+<h2 data-en="A few things I've been building." data-ar="بعض المشاريع التي أعمل عليها.">A few things I've been building.</h2>
+<p data-en="A selection of personal and development projects. More work can be added as the portfolio grows." data-ar="مجموعة من المشاريع الشخصية والتطويرية، ويمكن إضافة المزيد مع نمو معرض الأعمال.">
+A selection of personal and development projects. More work can be added as the portfolio grows.
+</p>
+</div>
+
+<div class="projects">
+
+<article class="project">
+<div class="project-art">
+<div class="browser">
+<span style="color:#9bb4ff;font-size:10px">RAMOAS STORE</span>
+<b>Find what you need.</b>
+<span style="color:#c6d5f4;font-size:11px">Product catalog · Shopping experience</span>
+</div>
+</div>
+<div class="projectbody">
+<h3>RAMOAS STORE</h3>
+<p data-en="A product catalog and store experience, designed to present products clearly and help visitors find where to buy." data-ar="كتالوج ومتجر لعرض المنتجات بوضوح ومساعدة الزوار في معرفة أماكن الشراء.">
+A product catalog and store experience, designed to present products clearly and help visitors find where to buy.
+</p>
+<div class="tags">
+<span class="tag">Web development</span>
+<span class="tag">Product catalog</span>
+<span class="tag">Bilingual UI</span>
+</div>
+<a class="textlink" href="https://deathzone3002.github.io/RAMOAS-STORE/" target="_blank" rel="noopener">Visit live project ↗</a>
+</div>
+</article>
+
+<article class="project">
+<div class="project-art alt">
+<div class="browser">
+<span style="color:#c5aaff;font-size:10px">MICROPAL</span>
+<b>A tiny companion.</b>
+<span style="color:#c6d5f4;font-size:11px">ESP8266 · OLED · Embedded UI</span>
+</div>
+</div>
+<div class="projectbody">
+<h3>MicroPal</h3>
+<p data-en="A handheld virtual-pet project combining embedded programming, interface design and hardware prototyping." data-ar="مشروع حيوان أليف افتراضي محمول يجمع بين برمجة الأنظمة المدمجة وتصميم الواجهات والنماذج الإلكترونية.">
+A handheld virtual-pet project combining embedded programming, interface design and hardware prototyping.
+</p>
+<div class="tags">
+<span class="tag">ESP8266</span>
+<span class="tag">Arduino</span>
+<span class="tag">UI design</span>
+</div>
+<span class="textlink" data-en="Personal project · In development" data-ar="مشروع شخصي · قيد التطوير">Personal project · In development</span>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="wrap aboutgrid">
+
+<div class="profilebox">
+<div class="avatar">A.</div>
+</div>
+
+<div class="aboutcopy">
+<div class="kicker" data-en="A LITTLE ABOUT ME" data-ar="نبذة عني">A LITTLE ABOUT ME</div>
+<h2 data-en="Hey, I'm Adham." data-ar="مرحبًا، أنا أدهم.">Hey, I'm Adham.</h2>
+
+<p data-en="I'm a freelance web developer based in Egypt. I enjoy turning ideas into useful, attractive websites. I work on the design and development, and I care about the details that make a site easy to use on phones and computers." data-ar="أنا مطور ويب مستقل من مصر. أحب تحويل الأفكار إلى مواقع جذابة وعملية. أهتم بالتصميم والتطوير وبالتفاصيل التي تجعل الموقع سهل الاستخدام على الهاتف والكمبيوتر.">
+I'm a freelance web developer based in Egypt. I enjoy turning ideas into useful, attractive websites. I work on the design and development, and I care about the details that make a site easy to use on phones and computers.
+</p>
+
+<p data-en="My goal is simple: help small businesses build a stronger online presence with a website that fits their needs." data-ar="هدفي بسيط: مساعدة المشروعات الصغيرة على بناء حضور أقوى على الإنترنت من خلال موقع يناسب احتياجاتها.">
+My goal is simple: help small businesses build a stronger online presence with a website that fits their needs.
+</p>
+
+<div class="skills">
+<span class="skill">HTML & CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Responsive design</span>
+<span class="skill">GitHub Pages</span>
+<span class="skill">UI development</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<div class="wrap">
+
+<div class="sectionhead">
+<div class="kicker" data-en="STARTING PACKAGES" data-ar="باقات مبدئية">STARTING PACKAGES</div>
+<h2 data-en="Affordable websites for every idea." data-ar="مواقع بأسعار تناسب كل فكرة.">Affordable websites for every idea.</h2>
+<p data-en="Choose the package that fits your needs. All prices are starting prices in EGP." data-ar="اختر الباقة المناسبة لاحتياجاتك. جميع الأسعار مبدئية بالجنيه المصري.">
+Choose the package that fits your needs. All prices are starting prices in EGP.
+</p>
+</div>
+
+<div class="pricing">
+
+<!-- PACKAGE 1 -->
+<article class="price">
+<h3 data-en="Landing Page" data-ar="صفحة تسويقية">Landing Page</h3>
+<div class="amount">300+ <small>EGP</small></div>
+<p data-en="A simple and attractive page for your business, product or service." data-ar="صفحة بسيطة وجذابة لمشروعك أو منتجك أو خدمتك.">
+A simple and attractive page for your business, product or service.
+</p>
+<ul>
+<li data-en="One-page website" data-ar="موقع من صفحة واحدة">One-page website</li>
+<li data-en="Mobile-friendly design" data-ar="متوافق مع الهواتف">Mobile-friendly design</li>
+<li data-en="Contact information" data-ar="معلومات التواصل">Contact information</li>
+</ul>
+<a class="textlink" href="#contact" data-en="Choose package ↗" data-ar="اختر الباقة ↗">Choose package ↗</a>
+</article>
+
+<!-- PACKAGE 2 -->
+<article class="price featured">
+<h3 data-en="Business Website" data-ar="موقع أعمال">Business Website</h3>
+<div class="amount">500+ <small>EGP</small></div>
+<p data-en="A professional website to introduce your business to customers." data-ar="موقع احترافي لتعريف العملاء بمشروعك.">
+A professional website to introduce your business to customers.
+</p>
+<ul>
+<li data-en="Up to 5 pages" data-ar="حتى 5 صفحات">Up to 5 pages</li>
+<li data-en="Responsive design" data-ar="تصميم متجاوب">Responsive design</li>
+<li data-en="Basic SEO setup" data-ar="إعداد أساسي لمحركات البحث">Basic SEO setup</li>
+</ul>
+<a class="textlink" href="#contact" data-en="Choose package ↗" data-ar="اختر الباقة ↗">Choose package ↗</a>
+</article>
+
+<!-- PACKAGE 3 -->
+<article class="price">
+<h3 data-en="Product Catalog" data-ar="كتالوج منتجات">Product Catalog</h3>
+<div class="amount">1,000+ <small>EGP</small></div>
+<p data-en="Display your products, photos and prices in one organized website." data-ar="اعرض منتجاتك وصورها وأسعارها في موقع منظم.">
+Display your products, photos and prices in one organized website.
+</p>
+<ul>
+<li data-en="Product listings" data-ar="عرض المنتجات">Product listings</li>
+<li data-en="Product photos and prices" data-ar="صور المنتجات والأسعار">Product photos and prices</li>
+<li data-en="WhatsApp ordering" data-ar="الطلب عبر واتساب">WhatsApp ordering</li>
+</ul>
+<a class="textlink" href="#contact" data-en="Choose package ↗" data-ar="اختر الباقة ↗">Choose package ↗</a>
+</article>
+
+<!-- PACKAGE 4 -->
+<article class="price">
+<h3 data-en="Custom Website" data-ar="موقع مخصص">Custom Website</h3>
+<div class="amount">1,500+ <small>EGP</small></div>
+<p data-en="A website designed around your specific ideas and requirements." data-ar="موقع مصمم خصيصًا ليناسب أفكارك ومتطلباتك.">
+A website designed around your specific ideas and requirements.
+</p>
+<ul>
+<li data-en="Custom design" data-ar="تصميم مخصص">Custom design</li>
+<li data-en="Special features" data-ar="خصائص إضافية">Special features</li>
+<li data-en="Personalized layout" data-ar="واجهة تناسب مشروعك">Personalized layout</li>
+</ul>
+<a class="textlink" href="#contact" data-en="Choose package ↗" data-ar="اختر الباقة ↗">Choose package ↗</a>
+</article>
+
+</div>
+
+<p style="color:var(--muted);font-size:12px;margin-top:18px" data-en="Final prices depend on the website's features and requirements. Domain, hosting and paid services are charged separately." data-ar="تختلف الأسعار النهائية حسب خصائص ومتطلبات الموقع. يتم احتساب النطاق والاستضافة والخدمات المدفوعة بشكل منفصل.">
+Final prices depend on the website's features and requirements. Domain, hosting and paid services are charged separately.
+</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="wrap">
+<div class="contactbox">
+
+<div class="kicker" data-en="HAVE A PROJECT IN MIND?" data-ar="هل لديك مشروع؟">HAVE A PROJECT IN MIND?</div>
+
+<h2 data-en="Let's build something great." data-ar="لنبنِ شيئًا رائعًا معًا.">Let's build something great.</h2>
+
+<p data-en="Tell me a little about your business and what kind of website you need. I'll get back to you to discuss the next steps." data-ar="أخبرني قليلًا عن مشروعك ونوع الموقع الذي تحتاجه، وسأتواصل معك لمناقشة الخطوات التالية.">
+Tell me a little about your business and what kind of website you need. I'll get back to you to discuss the next steps.
+</p>
+
+<div class="contactactions">
+<a class="btn primary" href="https://wa.me/201000006619" target="_blank" rel="noopener" data-en="Message me on WhatsApp ↗" data-ar="راسلني على واتساب ↗">
+Message me on WhatsApp ↗
+</a>
+</div>
+
+<p style="font-size:12px;margin-top:17px" data-en="For project inquiries, please include your business type, goals and preferred deadline." data-ar="لطلب عرض سعر، يُرجى توضيح نوع النشاط والأهداف والموعد المطلوب.">
+For project inquiries, please include your business type, goals and preferred deadline.
+</p>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="wrap footerin">
+<span>© <span id="year"></span> Adham Web Studio. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></span>
+<span data-en="Designed & developed by Adham · Egypt" data-ar="تصميم وتطوير أدهم · مصر">Designed & developed by Adham · Egypt</span>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/201000006619" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<script>
+const langBtn=document.getElementById('langBtn');
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navlinks');
+
+let lang=localStorage.getItem('adham-site-language')||'en';
+
+function setLang(next){
+lang=next;
+localStorage.setItem('adham-site-language',lang);
+
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+
+document.querySelectorAll('[data-en]').forEach(el=>{
+el.textContent=el.dataset[lang];
 });
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {threshold: 0.13, rootMargin: '0px 0px -35px 0px'});
-  revealTargets.forEach(el => revealObserver.observe(el));
-} else {
-  revealTargets.forEach(el => el.classList.add('is-visible'));
+
+document.querySelectorAll('[data-en-html]').forEach(el=>{
+el.innerHTML=el.dataset[lang+'Html'];
+});
+
+langBtn.textContent=lang==='en'?'العربية':'English';
 }
 
+langBtn.addEventListener('click',()=>{
+setLang(lang==='en'?'ar':'en');
+});
+
+menuBtn.addEventListener('click',()=>{
+nav.classList.toggle('open');
+});
+
+nav.querySelectorAll('a').forEach(a=>{
+a.addEventListener('click',()=>{
+nav.classList.remove('open');
+});
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
+
+setLang(lang);
+
+// Scroll-triggered slide reveals
+document.documentElement.classList.add('js-motion');
+
+const revealTargets=document.querySelectorAll(
+'section .sectionhead, section .card, section .project, section .aboutgrid > *, section .price, section .contactbox'
+);
+
+revealTargets.forEach((el,index)=>{
+el.classList.add('reveal');
+
+if(el.matches('.aboutgrid > :first-child, .sectionhead')){
+el.classList.add('from-left');
+}
+
+if(el.matches('.aboutgrid > :last-child')){
+el.classList.add('from-right');
+}
+
+if(el.matches('.card, .project, .price')){
+el.dataset.delay=String((index%4)+1);
+}
+});
+
+if('IntersectionObserver' in window){
+
+const revealObserver=new IntersectionObserver((entries,observer)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('is-visible');
+observer.unobserve(entry.target);
+}
+});
+},{
+threshold:0.13,
+rootMargin:'0px 0px -35px 0px'
+});
+
+revealTargets.forEach(el=>revealObserver.observe(el));
+
+}else{
+revealTargets.forEach(el=>el.classList.add('is-visible'));
+}
 </script>
-</body></html>
+
+</body>
+</html>
